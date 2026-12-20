@@ -1,0 +1,77 @@
+.skip-link {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 10000;
+  padding: 0.75rem 1rem;
+  border: 2px solid #000;
+  color: #000;
+  background: #fff;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.65rem;
+  line-height: 1.6;
+  transform: translateY(calc(-100% - 1rem));
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+:where(a[href], button, input:not([type='hidden']), select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #000;
+}
+
+:where(button, a, [role='button'], input:not([type='hidden']), select, textarea) {
+  animation: interactive-glow 1.8s ease-in-out infinite;
+  transition:
+    filter 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.start-button-depth {
+  animation: interactive-glow 1.8s ease-in-out infinite;
+}
+
+@keyframes interactive-glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0.2rem rgb(255 241 118 / 35%));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 0.8rem rgb(255 241 118 / 85%));
+  }
+}
+
+@keyframes interactive-glow-hover {
+  0%,
+  100% {
+    filter: hue-rotate(24deg) saturate(1.45) brightness(1.1)
+      drop-shadow(0 0 0.2rem rgb(255 241 118 / 35%));
+  }
+
+  50% {
+    filter: hue-rotate(24deg) saturate(1.45) brightness(1.1)
+      drop-shadow(0 0 0.8rem rgb(255 241 118 / 85%));
+  }
+}
+
+:where(button, a, [role='button'], input:not([type='hidden']), select, textarea):hover,
+.start-button-depth:hover {
+  animation-name: interactive-glow-hover;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(button, a, [role='button'], input:not([type='hidden']), select, textarea),
+  .start-button-depth {
+    animation: none;
+  }
+
+  :where(button, a, [role='button'], input:not([type='hidden']), select, textarea):hover {
+    filter: hue-rotate(24deg) saturate(1.45) brightness(1.1);
+  }
+}
+

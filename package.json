@@ -1,0 +1,9 @@
+{
+  "name": "flavour-conflict-web",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix flavourConflictVue run dev",
+    "build": "npm --prefix flavourConflictVue run build",
+    "preview": "npm --prefix flavourConflictVue run preview"
+  }
+}

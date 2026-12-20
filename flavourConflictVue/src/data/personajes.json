@@ -1,0 +1,102 @@
+[
+  {
+    "id": "Tullido salado",
+    "nombre": "Tullido salado",
+    "imagen": "Tullido salado.png"
+  },
+  {
+    "id": "Templario dulce",
+    "nombre": "Templario dulce",
+    "imagen": "Templario dulce.png"
+  },
+  {
+    "id": "Soldado salado 2",
+    "nombre": "Soldado salado",
+    "imagen": "Soldado salado 2.png"
+  },
+  {
+    "id": "Soldado salado 1",
+    "nombre": "Soldado salado",
+    "imagen": "Soldado salado 1.png"
+  },
+  {
+    "id": "Rey dulce",
+    "nombre": "Rey dulce",
+    "imagen": "Rey dulce.png"
+  },
+  {
+    "id": "Personaje salado genérico 2",
+    "nombre": "Habitante del reino salado",
+    "imagen": "Personaje salado genérico 2.png"
+  },
+  {
+    "id": "Personaje salado genérico 1",
+    "nombre": "Habitante del reino salado",
+    "imagen": "Personaje salado genérico 1.png"
+  },
+  {
+    "id": "Personaje dulce genérico 2",
+    "nombre": "Habitante del reino dulce",
+    "imagen": "Personaje dulce genérico 2.png"
+  },
+  {
+    "id": "Personaje dulce genérico 1",
+    "nombre": "Habitante del reino dulce",
+    "imagen": "Personaje dulce genérico 1.png"
+  },
+  {
+    "id": "Papa dulce",
+    "nombre": "Papa dulce",
+    "imagen": "Papa dulce.png"
+  },
+  {
+    "id": "Oficial salada",
+    "nombre": "Oficial salada",
+    "imagen": "Oficial salada.png"
+  },
+  {
+    "id": "Noble dulce 2",
+    "nombre": "Noble dulce",
+    "imagen": "Noble dulce 2.png"
+  },
+  {
+    "id": "Noble dulce 1",
+    "nombre": "Noble dulce",
+    "imagen": "Noble dulce 1.png"
+  },
+  {
+    "id": "Motero saldo 2",
+    "nombre": "Motero salado",
+    "imagen": "Motero saldo 2.png"
+  },
+  {
+    "id": "Motero salado 1",
+    "nombre": "Motero salado",
+    "imagen": "Motero salado 1.png"
+  },
+  {
+    "id": "Monje dulce 1",
+    "nombre": "Monje dulce",
+    "imagen": "Monje dulce 1.png"
+  },
+  {
+    "id": "Monja dulce 2",
+    "nombre": "Monja dulce",
+    "imagen": "Monja dulce 2.png"
+  },
+  {
+    "id": "Jefe motero salado",
+    "nombre": "Jefe motero salado",
+    "imagen": "Jefe motero salado.png"
+  },
+  {
+    "id": "Condesa Dulce",
+    "nombre": "Condesa Dulce",
+    "imagen": "Condesa Dulce.png"
+  },
+  {
+    "id": "Bartender Salado",
+    "nombre": "Bartender salado",
+    "imagen": "Bartender Salado.png"
+  }
+]
