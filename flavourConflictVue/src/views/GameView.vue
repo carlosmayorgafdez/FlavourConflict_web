@@ -63,7 +63,7 @@ const route = useRoute()
 const router = useRouter()
 const currentScreen = computed(() => route.meta.screen || 'home')
 const homeBackground = computed(() =>
-  `url("${resolveImagePath('/img/REINOS_HOMEPAGE.jpg', props.esNoche)}")`,
+  `url("${resolveImagePath('/img/escenarios/REINOS_HOMEPAGE.webp', props.esNoche)}")`,
 )
 const routeBeforeFinish = ref('home')
 const screenRouteNames = {
@@ -349,7 +349,7 @@ async function submitOpinion() {
           >
             <img
               class="kingdom-image"
-              :src="resolveImagePath(currentScreen === 'sweet-kingdom' ? '/img/REINO_DULCE.jpg' : '/img/REINO_SALADO.jpeg', props.esNoche)"
+              :src="resolveImagePath(currentScreen === 'sweet-kingdom' ? '/img/escenarios/REINO_DULCE.webp' : '/img/escenarios/REINO_SALADO.webp', props.esNoche)"
               :alt="currentScreen === 'sweet-kingdom' ? 'Reino dulce' : 'Reino salado'"
             />
             <template v-if="currentScreen === 'sweet-kingdom'">
@@ -960,7 +960,7 @@ async function submitOpinion() {
 
 .image-background__base,
 .image-background__highlight {
-  background-image: var(--scene-background, url('/img/escenarios/REINOS_HOMEPAGE.jpg'));
+  background-image: var(--scene-background, url('/img/img/escenarios/REINOS_HOMEPAGE.webp'));
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;

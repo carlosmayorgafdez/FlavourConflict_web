@@ -80,7 +80,7 @@ onUnmounted(() => window.removeEventListener('keydown', closeOnEscape))
       :aria-label="isOpen ? 'Cerrar opciones de partida' : 'Abrir opciones de partida'"
       @click.stop="isOpen = !isOpen"
     >
-      <img src="/img/tuerca.png" alt="" />
+      <img src="/img/img/tuerca.webp" alt="" />
     </BaseButton>
   </div>
 </template>

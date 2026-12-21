@@ -85,7 +85,7 @@ function closeDialogue() {
     @focusin="onFocusIn"
   >
     <div ref="contentRef" class="castle-canvas" :style="panStyle">
-      <img class="kingdom-image" :src="resolveImagePath('/img/CASTILLO.jpeg', props.esNoche)" alt="Castillo del reino dulce" />
+      <img class="kingdom-image" :src="resolveImagePath('/img/escenarios/CASTILLO.webp', props.esNoche)" alt="Castillo del reino dulce" />
       <img
         v-for="(character, index) in castleExtras"
         :key="`${character.id}-${index}`"

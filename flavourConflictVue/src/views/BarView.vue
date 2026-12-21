@@ -86,7 +86,7 @@ function closeDialogue() {
     @focusin="onFocusIn"
   >
     <div ref="contentRef" class="bar-canvas" :style="panStyle">
-      <img class="kingdom-image" :src="resolveImagePath('/img/BAR.jpeg', props.esNoche)" alt="Edificio central del reino salado" />
+      <img class="kingdom-image" :src="resolveImagePath('/img/escenarios/BAR.webp', props.esNoche)" alt="Edificio central del reino salado" />
       <template v-for="(character, index) in barCharacters" :key="`${character.id}-${index}`">
         <BaseButton
           v-if="character.interactive"

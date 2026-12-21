@@ -87,7 +87,7 @@ function closeDialogue() {
     @focusin="onFocusIn"
   >
     <div ref="contentRef" class="lake-canvas" :style="panStyle">
-      <img class="kingdom-image" :src="resolveImagePath('/img/LAGO_SOJA.jpeg', props.esNoche)" alt="Lago de soja del reino salado" />
+      <img class="kingdom-image" :src="resolveImagePath('/img/escenarios/LAGO_SOJA.webp', props.esNoche)" alt="Lago de soja del reino salado" />
       <template v-for="(character, index) in lakeCharacters" :key="`${character.id}-${index}`">
         <BaseButton
           v-if="character.interactive"

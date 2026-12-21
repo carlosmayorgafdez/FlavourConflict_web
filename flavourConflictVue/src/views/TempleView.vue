@@ -85,7 +85,7 @@ function closeDialogue() {
     @focusin="onFocusIn"
   >
     <div ref="contentRef" class="temple-canvas" :style="panStyle">
-      <img class="kingdom-image" :src="resolveImagePath('/img/TEMPLO.jpeg', props.esNoche)" alt="Templo del reino dulce" />
+      <img class="kingdom-image" :src="resolveImagePath('/img/escenarios/TEMPLO.webp', props.esNoche)" alt="Templo del reino dulce" />
       <template v-for="(character, index) in templeCharacters" :key="`${character.id}-${index}`">
         <BaseButton
           v-if="character.interactive"

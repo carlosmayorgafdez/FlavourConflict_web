@@ -24,7 +24,7 @@ Si se termina el juego, aparece una pantalla para escribir una opinión. La opin
 
 Si se reinicia la partida, se borran el nombre y la marca de opinión guardados. Así, otra persona puede escribir su propio nombre y comenzar desde el principio.
 
-Las imágenes de los escenarios pueden cambiar entre el día y la noche según la hora de Madrid. El cambio ayuda a dar a cada lugar una apariencia distinta según el momento.
+Las imágenes de los escenarios que tienen una versión nocturna disponible pueden cambiar entre el día y la noche según la hora de Madrid. El cambio ayuda a dar a cada lugar una apariencia distinta según el momento.
 
 ## Enlaces
 
@@ -104,8 +104,8 @@ Cada entrada contiene el identificador del personaje, su nombre visible y el nom
 - `package.json`: contiene los comandos generales del proyecto situado en la raíz.
 - `flavourConflictVue/`: contiene toda la aplicación Vue y el juego.
 - `flavourConflictVue/public/`: guarda imágenes, iconos y fondos visibles en el navegador.
-- `flavourConflictVue/public/img/personajes/`: contiene las ilustraciones de los personajes.
-- `flavourConflictVue/public/img/escenarios/`: contiene los mapas y los fondos de los escenarios.
+- `flavourConflictVue/public/img/img/personajes/`: contiene las ilustraciones de los personajes en formato WebP.
+- `flavourConflictVue/public/img/img/escenarios/`: contiene los mapas y los fondos de los escenarios en formato WebP.
 - `flavourConflictVue/src/`: contiene las pantallas, piezas reutilizables y datos principales.
 - `flavourConflictVue/src/views/`: reúne las pantallas completas, como el inicio, los reinos y los escenarios.
 - `flavourConflictVue/src/components/`: reúne piezas pequeñas, como botones, tarjetas y cuadros de diálogo.
