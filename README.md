@@ -116,7 +116,7 @@ Cada entrada contiene el identificador del personaje, su nombre visible y el nom
 
 Las carpetas `node_modules/` y `dist/` no forman parte del trabajo manual. `node_modules/` contiene herramientas descargadas y `dist/` contiene una versión preparada para publicar.
 
-## 💻 Para quien quiera abrirlo en su ordenador
+## Para quien quiera abrirlo en su ordenador
 
 Este proyecto necesita Node.js. La versión indicada permite Node.js 22.18.0 o una versión posterior de la rama 22, o Node.js 24.12.0 o superior.
 
